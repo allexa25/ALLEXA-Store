@@ -2,6 +2,26 @@
     "schema_version": 1,
     "store_name": "ALLEXA Store",
     "publisher": "ALLEXA",
-    "updated_at": null,
-    "applications": []
+    "updated_at": "2026-12-17T13:03:59.663997+00:00",
+    "applications": [
+        {
+            "name": "Calculator ALLEXA",
+            "package_name": "ro.allexa.calculatorprofessional",
+            "version_name": "1.0.18",
+            "version_code": 18,
+            "min_sdk": "26",
+            "target_sdk": "37",
+            "size_bytes": 1586120,
+            "sha256": "696b13bf7c2ec381e89e7713818d329e1c2a56c6d4a6f8041343daf6447824ce",
+            "certificate_sha256": "f28e5b94395de273e573f1cf6eb88189cb71315f8597ddcbba54c805c44cdee4",
+            "category": "Utilitare",
+            "description": "Calculator ALLEXA este o aplicație de calcul pentru Android, cu o interfață modernă, intuitivă și ușor de utilizat, concepută pentru calculele de zi cu zi.",
+            "release_notes": "",
+            "release_tag": "ro.allexa.calculatorprofessional-v18",
+            "apk_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.calculatorprofessional-v18/application.apk",
+            "icon_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.calculatorprofessional-v18/icon.png",
+            "screenshots": [],
+            "published_at": "2026-12-17T13:03:59.249841+00:00"
+        }
+    ]
 }
