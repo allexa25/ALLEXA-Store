@@ -2,7 +2,31 @@
     "schema_version": 1,
     "store_name": "ALLEXA Store",
     "publisher": "ALLEXA",
-    "updated_at": "2026-12-17T14:40:32.766864+00:00",
-    "applications": [],
+    "updated_at": "2026-12-17T14:46:30.335261+00:00",
+    "applications": [
+        {
+            "name": "Calculator ALLEXA",
+            "package_name": "ro.allexa.calculatorprofessional",
+            "version_name": "1.0.17",
+            "version_code": 17,
+            "min_sdk": "26",
+            "target_sdk": "37",
+            "size_bytes": 1586124,
+            "sha256": "35cac5e8c38e8ddb0527da4f0d73bec941bcd6a69156c7a0622fa607dd221c88",
+            "certificate_sha256": "93b953d139c1bff0ee9e29e82fc29a0ba7e67451451e29d777496f524c6291f2",
+            "category": "Utilitare",
+            "description": "Calculator ALLEXA este o aplicație de calcul pentru Android, cu o interfață modernă, intuitivă și ușor de utilizat, concepută pentru calculele de zi cu zi.",
+            "release_notes": "",
+            "release_tag": "ro.allexa.calculatorprofessional-v17",
+            "apk_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.calculatorprofessional-v17/application.apk",
+            "icon_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.calculatorprofessional-v17/icon.png",
+            "screenshots": [
+                "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.calculatorprofessional-v17/screenshot-01.png",
+                "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.calculatorprofessional-v17/screenshot-02.png",
+                "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.calculatorprofessional-v17/screenshot-03.png"
+            ],
+            "published_at": "2026-12-17T14:46:29.863362+00:00"
+        }
+    ],
     "withdrawn_applications": []
 }
