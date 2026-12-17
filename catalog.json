@@ -2,7 +2,7 @@
     "schema_version": 1,
     "store_name": "ALLEXA Store",
     "publisher": "ALLEXA",
-    "updated_at": "2026-12-17T14:50:22.292180+00:00",
+    "updated_at": "2026-12-17T15:14:17.276061+00:00",
     "applications": [
         {
             "name": "Calculator ALLEXA",
@@ -26,6 +26,25 @@
                 "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.calculatorprofessional-v18/screenshot-03.png"
             ],
             "published_at": "2026-12-17T14:50:21.809020+00:00"
+        },
+        {
+            "name": "Cool TV",
+            "package_name": "ro.allexa.cooltv_allexa",
+            "version_name": "5.0.3",
+            "version_code": 8,
+            "min_sdk": "23",
+            "target_sdk": "37",
+            "size_bytes": 192362741,
+            "sha256": "e3e0f236e8ce606bc7b3c159be4b121f9d849ebc03e2520006530bed4c4a96dc",
+            "certificate_sha256": "6839b2eed5a779dc57636daa01b32905a63c20690d5c11888fb824fc97f4d33d",
+            "category": "Utilitare",
+            "description": "Cool TV este o aplicație multimedia pentru vizionarea canalelor de televiziune online, cu o interfață modernă, intuitivă și ușor de utilizat.\n\nAplicația oferă acces rapid la canale TV românești și internaționale, organizate pe categorii, precum știri, sport, filme, documentare, muzică și divertisment.\n\nConcepută pentru o experiență de vizionare confortabilă, Cool TV permite navigarea rapidă între canale și redarea conținutului în timp real.\n\nDisponibilitatea canalelor și calitatea redării depind de sursele de transmisie și de conexiunea la internet.\n\nDezvoltată de ALLEXA.",
+            "release_notes": "",
+            "release_tag": "ro.allexa.cooltv_allexa-v8",
+            "apk_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.cooltv_allexa-v8/application.apk",
+            "icon_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.cooltv_allexa-v8/icon.png",
+            "screenshots": [],
+            "published_at": "2026-12-17T15:14:16.809036+00:00"
         }
     ],
     "withdrawn_applications": []
