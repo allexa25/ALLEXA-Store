@@ -2,7 +2,7 @@
     "schema_version": 1,
     "store_name": "ALLEXA Store",
     "publisher": "ALLEXA",
-    "updated_at": "2026-12-17T15:17:00.590485+00:00",
+    "updated_at": "2026-12-17T15:46:06.631417+00:00",
     "applications": [
         {
             "name": "Calculator ALLEXA",
@@ -47,6 +47,25 @@
             "published_at": "2026-12-17T15:17:00.116127+00:00",
             "first_published_at": "2026-12-17T15:14:16.809036+00:00",
             "previous_version_code": 8
+        },
+        {
+            "name": "Calcule Electrice Professional",
+            "package_name": "ro.allexa.calculeelectrice",
+            "version_name": "1.0",
+            "version_code": 1,
+            "min_sdk": "26",
+            "target_sdk": "37",
+            "size_bytes": 29916176,
+            "sha256": "f4e50f733eb134cfec69923369668801e8f3e6a8ea172a6d51510fc11661c2af",
+            "certificate_sha256": "f28e5b94395de273e573f1cf6eb88189cb71315f8597ddcbba54c805c44cdee4",
+            "category": "Utilitare",
+            "description": "Calcule Electrice Profesional este o aplicație utilitară destinată electricienilor, tehnicienilor, instalatorilor și pasionaților de electrotehnică, concepută pentru efectuarea rapidă și eficientă a calculelor electrice uzuale.\n\nInterfața modernă, intuitivă și ușor de utilizat permite introducerea parametrilor și obținerea rezultatelor într-un format clar și accesibil.\n\nUn instrument practic pentru activitatea profesională, verificarea calculelor și estimarea parametrilor instalațiilor electrice.\n\nRezultatele au caracter informativ și nu înlocuiesc proiectarea de specialitate sau verificarea conformității cu normativele în vigoare.\n\nDezvoltată de ALLEXA.",
+            "release_notes": "",
+            "release_tag": "ro.allexa.calculeelectrice-v1",
+            "apk_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.calculeelectrice-v1/application.apk",
+            "icon_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.calculeelectrice-v1/icon.png",
+            "screenshots": [],
+            "published_at": "2026-12-17T15:46:06.191628+00:00"
         }
     ],
     "withdrawn_applications": []
