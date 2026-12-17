@@ -2,7 +2,7 @@
     "schema_version": 1,
     "store_name": "ALLEXA Store",
     "publisher": "ALLEXA",
-    "updated_at": "2026-12-17T19:04:28.031103+00:00",
+    "updated_at": "2026-12-17T19:30:01.307798+00:00",
     "applications": [
         {
             "name": "Calculator ALLEXA",
@@ -45,7 +45,9 @@
             "icon_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.calculeelectrice-v1/icon.png",
             "screenshots": [],
             "published_at": "2026-12-17T15:46:06.191628+00:00"
-        },
+        }
+    ],
+    "withdrawn_applications": [
         {
             "name": "Cool TV",
             "package_name": "ro.allexa.cooltv_allexa",
@@ -65,8 +67,8 @@
             "screenshots": [],
             "published_at": "2026-12-17T19:04:27.578173+00:00",
             "first_published_at": "2026-12-17T15:14:16.809036+00:00",
-            "previous_version_code": 9
+            "previous_version_code": 9,
+            "withdrawn_at": "2026-12-17T19:30:01.307757+00:00"
         }
-    ],
-    "withdrawn_applications": []
+    ]
 }
