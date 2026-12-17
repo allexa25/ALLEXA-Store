@@ -2,7 +2,7 @@
     "schema_version": 1,
     "store_name": "ALLEXA Store",
     "publisher": "ALLEXA",
-    "updated_at": "2026-12-17T13:03:59.663997+00:00",
+    "updated_at": "2026-12-17T13:31:57.576822+00:00",
     "applications": [
         {
             "name": "Calculator ALLEXA",
@@ -20,8 +20,13 @@
             "release_tag": "ro.allexa.calculatorprofessional-v18",
             "apk_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.calculatorprofessional-v18/application.apk",
             "icon_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.calculatorprofessional-v18/icon.png",
-            "screenshots": [],
-            "published_at": "2026-12-17T13:03:59.249841+00:00"
+            "screenshots": [
+                "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.calculatorprofessional-v18/screenshot-e3cef8296db14e56-01.png",
+                "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.calculatorprofessional-v18/screenshot-e3cef8296db14e56-02.png",
+                "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.calculatorprofessional-v18/screenshot-e3cef8296db14e56-03.png"
+            ],
+            "published_at": "2026-12-17T13:03:59.249841+00:00",
+            "modified_at": "2026-12-17T13:31:57.576748+00:00"
         }
     ]
 }
