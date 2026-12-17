@@ -2,7 +2,7 @@
     "schema_version": 1,
     "store_name": "ALLEXA Store",
     "publisher": "ALLEXA",
-    "updated_at": "2026-12-17T19:30:05.753423+00:00",
+    "updated_at": "2026-12-17T19:34:56.630992+00:00",
     "applications": [
         {
             "name": "Calculator ALLEXA",
@@ -45,6 +45,25 @@
             "icon_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.calculeelectrice-v1/icon.png",
             "screenshots": [],
             "published_at": "2026-12-17T15:46:06.191628+00:00"
+        },
+        {
+            "name": "Cool TV",
+            "package_name": "ro.allexa.cooltv_allexa",
+            "version_name": "5.0.4",
+            "version_code": 9,
+            "min_sdk": "23",
+            "target_sdk": "37",
+            "size_bytes": 192362741,
+            "sha256": "80f310408a42af47b39f8edc1a3e82e7a4acfce8e3671bba113fc38882689a35",
+            "certificate_sha256": "6839b2eed5a779dc57636daa01b32905a63c20690d5c11888fb824fc97f4d33d",
+            "category": "Multimedia",
+            "description": "**Cool TV** este o aplicație modernă pentru vizionarea posturilor de televiziune din România, concepută pentru o experiență simplă, rapidă și intuitivă, atât pe dispozitivele Android, cât și pe Google TV.\n\n**Caracteristici principale:**\n- Acces la posturi de televiziune românești.\n- Organizarea canalelor pe categorii: știri, sport, filme, muzică, documentare și divertisment.\n- Căutare rapidă a posturilor preferate.\n- Interfață modernă și intuitivă.\n- Navigare simplă între canalele TV.\n- Compatibilitate cu telefoane și tablete Android, Google TV și Chromecast cu Google TV.\n- Navigare cu telecomanda pe televizor.\n\nDezvoltată de ALLEXA, aplicația Cool TV aduce televiziunea românească mai aproape de tine, într-o singură aplicație, fie că ești acasă, în fața televizorului sau în deplasare.\n\nDisponibilitatea și calitatea canalelor depind de sursele de transmisie și de conexiunea la internet.",
+            "release_notes": "",
+            "release_tag": "ro.allexa.cooltv_allexa-v9",
+            "apk_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.cooltv_allexa-v9/application.apk",
+            "icon_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.cooltv_allexa-v9/icon.png",
+            "screenshots": [],
+            "published_at": "2026-12-17T19:34:56.119479+00:00"
         }
     ],
     "withdrawn_applications": []
