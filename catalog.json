@@ -2,8 +2,9 @@
     "schema_version": 1,
     "store_name": "ALLEXA Store",
     "publisher": "ALLEXA",
-    "updated_at": "2026-12-17T13:31:57.576822+00:00",
-    "applications": [
+    "updated_at": "2026-12-17T14:40:29.505753+00:00",
+    "applications": [],
+    "withdrawn_applications": [
         {
             "name": "Calculator ALLEXA",
             "package_name": "ro.allexa.calculatorprofessional",
@@ -26,7 +27,8 @@
                 "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.calculatorprofessional-v18/screenshot-e3cef8296db14e56-03.png"
             ],
             "published_at": "2026-12-17T13:03:59.249841+00:00",
-            "modified_at": "2026-12-17T13:31:57.576748+00:00"
+            "modified_at": "2026-12-17T13:31:57.576748+00:00",
+            "withdrawn_at": "2026-12-17T14:40:29.505688+00:00"
         }
     ]
 }
