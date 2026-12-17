@@ -2,7 +2,7 @@
     "schema_version": 1,
     "store_name": "ALLEXA Store",
     "publisher": "ALLEXA",
-    "updated_at": "2026-12-17T19:30:01.307798+00:00",
+    "updated_at": "2026-12-17T19:30:05.753423+00:00",
     "applications": [
         {
             "name": "Calculator ALLEXA",
@@ -47,28 +47,5 @@
             "published_at": "2026-12-17T15:46:06.191628+00:00"
         }
     ],
-    "withdrawn_applications": [
-        {
-            "name": "Cool TV",
-            "package_name": "ro.allexa.cooltv_allexa",
-            "version_name": "5.0.7",
-            "version_code": 12,
-            "min_sdk": "23",
-            "target_sdk": "37",
-            "size_bytes": 192362741,
-            "sha256": "c45996d7e226ccb26439163d9b910af6eef67294fd46e0e4db8c045dd0cf1c8f",
-            "certificate_sha256": "6839b2eed5a779dc57636daa01b32905a63c20690d5c11888fb824fc97f4d33d",
-            "category": "Utilitare",
-            "description": "Cool TV este o aplicație multimedia pentru vizionarea canalelor de televiziune online, cu o interfață modernă, intuitivă și ușor de utilizat.\n\nAplicația oferă acces rapid la canale TV românești și internaționale, organizate pe categorii, precum știri, sport, filme, documentare, muzică și divertisment.\n\nConcepută pentru o experiență de vizionare confortabilă, Cool TV permite navigarea rapidă între canale și redarea conținutului în timp real.\n\nDisponibilitatea canalelor și calitatea redării depind de sursele de transmisie și de conexiunea la internet.\n\nDezvoltată de ALLEXA.",
-            "release_notes": "",
-            "release_tag": "ro.allexa.cooltv_allexa-v12",
-            "apk_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.cooltv_allexa-v12/application.apk",
-            "icon_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.cooltv_allexa-v12/icon.png",
-            "screenshots": [],
-            "published_at": "2026-12-17T19:04:27.578173+00:00",
-            "first_published_at": "2026-12-17T15:14:16.809036+00:00",
-            "previous_version_code": 9,
-            "withdrawn_at": "2026-12-17T19:30:01.307757+00:00"
-        }
-    ]
+    "withdrawn_applications": []
 }
