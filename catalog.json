@@ -2,7 +2,7 @@
     "schema_version": 1,
     "store_name": "ALLEXA Store",
     "publisher": "ALLEXA",
-    "updated_at": "2026-12-18T07:01:26.555172+00:00",
+    "updated_at": "2026-12-18T07:07:15.609529+00:00",
     "applications": [
         {
             "name": "Calculator ALLEXA",
@@ -134,6 +134,27 @@
             "icon_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.busola-v1/icon.png",
             "screenshots": [],
             "published_at": "2026-12-18T07:01:25.983712+00:00"
+        },
+        {
+            "name": "Radio România Auto",
+            "package_name": "ro.radioromania.auto",
+            "version_name": "1.0",
+            "version_code": 1,
+            "min_sdk": "26",
+            "target_sdk": "35",
+            "size_bytes": 18121538,
+            "sha256": "fe694f61a1e6cf5d62bec0a00b006f1797891f10eab2c1caaa26fec150137244",
+            "certificate_sha256": "008368fca2868b5e6c77e359abcad983dcb882261ae33bbf45337b0850e9b26a",
+            "category": "Multimedia",
+            "description": "Radio România Auto – Radioul tău, oriunde ai merge!\n\nO aplicație modernă pentru ascultarea posturilor de radio românești prin internet, special concepută pentru utilizarea în mașină, acasă sau în călătorii.\n\nCaracteristici principale:\n\n• Ascultarea posturilor de radio românești în direct.\n• Integrare Android Auto pentru utilizarea directă pe sistemul multimedia al mașinii.\n• Suport Google Cast pentru transmiterea sunetului către televizoare și boxe compatibile.\n• Schimbarea posturilor direct din interfața Android Auto.\n• Crearea și gestionarea listei de posturi favorite.\n• Personalizarea denumirilor posturilor de radio.\n• Anunțuri vocale la schimbarea posturilor.\n• Memorarea și reluarea automată a ultimului post ascultat.\n• Interfață modernă, intuitivă și adaptată utilizării în mașină.\n• Recepție radio prin internet, independentă de acoperirea FM.\n\nÎn mașină, pe telefon, pe televizor sau pe sistemul audio de acasă, posturile tale preferate sunt mereu la îndemână.\n\nRadio România Auto – Muzică, informație și divertisment la fiecare kilometru!\n\nDezvoltat de ALLEXA.",
+            "release_notes": "• Integrare Android Auto.\n• Suport Google Cast.\n• Gestionarea posturilor favorite.\n• Personalizarea denumirilor posturilor.\n• Anunțuri vocale la schimbarea posturilor.\n• Reluarea automată a ultimului post ascultat.\n• Îmbunătățirea interfeței și a stabilității redării.",
+            "release_tag": "ro.radioromania.auto-v1",
+            "apk_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.radioromania.auto-v1/application.apk",
+            "icon_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.radioromania.auto-v1/icon.png",
+            "screenshots": [
+                "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.radioromania.auto-v1/screenshot-01.png"
+            ],
+            "published_at": "2026-12-18T07:07:15.070876+00:00"
         }
     ],
     "withdrawn_applications": []
