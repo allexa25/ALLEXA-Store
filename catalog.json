@@ -2,7 +2,7 @@
     "schema_version": 1,
     "store_name": "ALLEXA Store",
     "publisher": "ALLEXA",
-    "updated_at": "2026-12-17T20:10:37.573059+00:00",
+    "updated_at": "2026-12-18T05:43:10.153614+00:00",
     "applications": [
         {
             "name": "Calculator ALLEXA",
@@ -64,6 +64,29 @@
             "icon_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.cooltv_allexa-v12/icon.png",
             "screenshots": [],
             "published_at": "2026-12-17T20:10:37.108095+00:00"
+        },
+        {
+            "name": "ALLEXA IPTV",
+            "package_name": "ro.allexa.iptv.mpvtest",
+            "version_name": "0.5.32",
+            "version_code": 43,
+            "min_sdk": "26",
+            "target_sdk": "37",
+            "size_bytes": 44647130,
+            "sha256": "2ec2477a076695c68aeb2970e7aa5cb23d5516521df92a23fa9d1022eba2c38b",
+            "certificate_sha256": "75c30abae1bc22d07f30c4cfb223809372bead27eb7e4853b92eb82d6e1c6f3e",
+            "category": "Multimedia",
+            "description": "# ALLEXA IPTV\n\n**Televiziune fără frontiere, într-o singură aplicație.**\n\nALLEXA IPTV este un player multimedia modern pentru Android, conceput pentru vizionarea canalelor TV online, oferind o interfață intuitivă, elegantă și ușor de utilizat.\n\nAplicația permite accesarea fluxurilor IPTV din România și din întreaga lume, organizate pe categorii, pentru o experiență de vizionare simplă și confortabilă.\n\n**Caracteristici principale:**\n\n- Redare a canalelor TV în direct prin internet.\n- Suport pentru liste IPTV în format M3U și M3U8.\n- Motoare multimedia performante VLC și MPV.\n- Detectarea automată a fluxurilor video.\n- Organizarea canalelor pe categorii: știri, filme, sport, documentare, muzică și divertisment.\n- Transmiterea conținutului către televizoare prin Chromecast.\n- Interfață modernă, optimizată pentru dispozitive Android.\n- Suport multilingv: română, engleză și chineză.\n- Redare optimizată pentru stabilitate și fluiditate.\n\nALLEXA IPTV îmbină performanța, simplitatea și flexibilitatea într-o experiență multimedia modernă.\n\n*Disponibilitatea și calitatea canalelor depind de sursele IPTV și de conexiunea la internet.*\n\n**Dezvoltator:** ALLEXA\n\n**Platformă:** Android",
+            "release_notes": "",
+            "release_tag": "ro.allexa.iptv.mpvtest-v43",
+            "apk_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.iptv.mpvtest-v43/application.apk",
+            "icon_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.iptv.mpvtest-v43/icon.png",
+            "screenshots": [
+                "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.iptv.mpvtest-v43/screenshot-01.png",
+                "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.iptv.mpvtest-v43/screenshot-02.png",
+                "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.iptv.mpvtest-v43/screenshot-03.png"
+            ],
+            "published_at": "2026-12-18T05:43:09.756834+00:00"
         }
     ],
     "withdrawn_applications": []
