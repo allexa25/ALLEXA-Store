@@ -2,7 +2,7 @@
     "schema_version": 1,
     "store_name": "ALLEXA Store",
     "publisher": "ALLEXA",
-    "updated_at": "2026-12-18T06:47:25.290506+00:00",
+    "updated_at": "2026-12-18T06:56:15.125387+00:00",
     "applications": [
         {
             "name": "Calculator ALLEXA",
@@ -93,6 +93,27 @@
                 "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.iptv.mpvtest-v43/screenshot-03.png"
             ],
             "published_at": "2026-12-18T05:43:09.756834+00:00"
+        },
+        {
+            "name": "Calendar Școlar",
+            "package_name": "ro.allexa.calendar_scolar",
+            "version_name": "1.0.0",
+            "version_code": 1,
+            "min_sdk": "24",
+            "target_sdk": "36",
+            "size_bytes": 48289338,
+            "sha256": "3f2b4d4621e08ad9463917ebd25726a834960cd80339eb70187b1b4e036acdaa",
+            "certificate_sha256": "511604454b6cf374c8b477ca7cd956f789d720cc8c7e44561a98267d38297cdc",
+            "category": "Educație",
+            "description": "Calendar Școlar – Tot anul școlar, la îndemâna ta!\n\nO aplicație simplă, modernă și intuitivă, dedicată elevilor, părinților și cadrelor didactice, pentru consultarea structurii anului școlar din România.\n\nCaracteristici principale:\n\n• Afișarea calendarului școlar complet.\n• Evidențierea modulelor de cursuri și a perioadelor de vacanță.\n• Selectarea județului pentru afișarea vacanței mobile.\n• Evidențierea sărbătorilor legale și a zilelor libere.\n• Marcarea săptămânilor „Școala altfel” și „Săptămâna verde”.\n• Consultarea structurii anului școlar pentru clasele terminale.\n• Interfață modernă, clară și ușor de utilizat.\n• Structura calendarului bazată pe ordinele oficiale ale Ministerului Educației.\n\nO aplicație practică, fără funcții inutile, concepută pentru a avea întotdeauna la îndemână informațiile importante despre anul școlar.\n\nCalendar Școlar și atât!\n\nDezvoltat de ALLEXA.",
+            "release_notes": "",
+            "release_tag": "ro.allexa.calendar_scolar-v1",
+            "apk_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.calendar_scolar-v1/application.apk",
+            "icon_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.calendar_scolar-v1/icon.png",
+            "screenshots": [
+                "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.calendar_scolar-v1/screenshot-01.png"
+            ],
+            "published_at": "2026-12-18T06:56:14.698019+00:00"
         }
     ],
     "withdrawn_applications": []
