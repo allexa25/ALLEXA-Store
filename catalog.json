@@ -2,7 +2,7 @@
     "schema_version": 1,
     "store_name": "ALLEXA Store",
     "publisher": "ALLEXA",
-    "updated_at": "2026-12-18T07:00:00.304817+00:00",
+    "updated_at": "2026-12-18T07:01:26.555172+00:00",
     "applications": [
         {
             "name": "Calculator ALLEXA",
@@ -115,6 +115,25 @@
             ],
             "published_at": "2026-12-18T06:56:14.698019+00:00",
             "modified_at": "2026-12-18T07:00:00.304760+00:00"
+        },
+        {
+            "name": "Busola",
+            "package_name": "ro.allexa.busola",
+            "version_name": "1.0",
+            "version_code": 1,
+            "min_sdk": "26",
+            "target_sdk": "37",
+            "size_bytes": 8493047,
+            "sha256": "ead13e7f33ce23f11f0ce949fae3a8757978ae8e11df3ba1f69fc65d5e371388",
+            "certificate_sha256": "f28e5b94395de273e573f1cf6eb88189cb71315f8597ddcbba54c805c44cdee4",
+            "category": "Utilitare",
+            "description": "Busolă / Boloboc – Orientare și măsurare într-o singură aplicație!\n\nTransformă telefonul într-un instrument digital practic, util atât în activitățile cotidiene, cât și în lucrările de construcții, amenajări interioare sau activități în aer liber.\n\nCaracteristici principale:\n\n• Busolă digitală pentru orientare și identificarea punctelor cardinale.\n• Afișarea direcției în grade.\n• Boloboc digital pentru verificarea planeității și înclinației suprafețelor.\n• Utilizarea senzorilor integrați ai telefonului.\n• Interfață modernă, intuitivă și ușor de utilizat.\n• Acces rapid la instrumentele de orientare și măsurare.\n\nIdeală pentru bricolaj, construcții, montaj, drumeții și activități de zi cu zi.\n\nDouă instrumente utile, mereu la îndemână!\n\nPrecizia măsurătorilor depinde de senzorii și calibrarea dispozitivului.\n\nDezvoltat de ALLEXA.",
+            "release_notes": "• Busolă și boloboc digital integrate într-o singură aplicație.\n• Afișarea în timp real a măsurătorilor.\n• Interfață simplă și intuitivă.\n• Optimizare pentru dispozitive Android.",
+            "release_tag": "ro.allexa.busola-v1",
+            "apk_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.busola-v1/application.apk",
+            "icon_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.busola-v1/icon.png",
+            "screenshots": [],
+            "published_at": "2026-12-18T07:01:25.983712+00:00"
         }
     ],
     "withdrawn_applications": []
