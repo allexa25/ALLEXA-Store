@@ -2,7 +2,7 @@
     "schema_version": 1,
     "store_name": "ALLEXA Store",
     "publisher": "ALLEXA",
-    "updated_at": "2026-12-18T06:46:37.530770+00:00",
+    "updated_at": "2026-12-18T06:47:25.290506+00:00",
     "applications": [
         {
             "name": "Calculator ALLEXA",
@@ -65,8 +65,11 @@
             "release_tag": "ro.allexa.cooltv_allexa-v12",
             "apk_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.cooltv_allexa-v12/application.apk",
             "icon_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.cooltv_allexa-v12/icon.png",
-            "screenshots": [],
-            "published_at": "2026-12-17T20:10:37.108095+00:00"
+            "screenshots": [
+                "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.cooltv_allexa-v12/screenshot-5610fc33036c4d29-01.png"
+            ],
+            "published_at": "2026-12-17T20:10:37.108095+00:00",
+            "modified_at": "2026-12-18T06:47:25.290454+00:00"
         },
         {
             "name": "ALLEXA IPTV",
