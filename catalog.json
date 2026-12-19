@@ -2,7 +2,7 @@
     "schema_version": 1,
     "store_name": "ALLEXA Store",
     "publisher": "ALLEXA",
-    "updated_at": "2026-12-19T11:21:12.297588+00:00",
+    "updated_at": "2026-12-19T11:42:01.316214+00:00",
     "applications": [
         {
             "name": "Calculator ALLEXA",
@@ -174,6 +174,25 @@
             "icon_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.allexa.telemetruprofessional-v1/icon.png",
             "screenshots": [],
             "published_at": "2026-12-19T11:21:11.776009+00:00"
+        },
+        {
+            "name": "Construct Pro",
+            "package_name": "ro.toolbox.professional",
+            "version_name": "1.0.0",
+            "version_code": 1,
+            "min_sdk": "26",
+            "target_sdk": "37",
+            "size_bytes": 9189979,
+            "sha256": "b04f1b8cd155a051f9e3b61459e8efdf1b5fcbdae0b2e4a14dfc249ce5e7ef4b",
+            "certificate_sha256": "dfcc9b8074cf903bb5a041fdec110c84d71fc060f0ab7683a883fd612c6dc1f5",
+            "category": "Utilitare",
+            "description": "**Construct Pro – Calculator profesional pentru construcții și devize**\n\nConstruct Pro este o aplicație complexă, destinată profesioniștilor din construcții, instalatorilor, electricienilor și persoanelor care doresc să planifice eficient lucrările de construcții, renovare și amenajare.\n\n**Funcționalități principale:**\n\n- Calculul volumului și compoziției betonului.\n- Calculul necesarului de materiale pentru zidărie.\n- Calculul armăturilor și fundațiilor.\n- Calculul greutății profilelor și tablelor metalice.\n- Calculul necesarului de gresie, parchet, glet, vopsea, gips-carton, tapet și plinte.\n- Dimensionarea tablourilor electrice și estimarea numărului de module necesare.\n- Estimarea costurilor materialelor și manoperei.\n- Catalog de tarife pentru lucrări, cu posibilitatea personalizării prețurilor.\n- Crearea și gestionarea devizelor de lucrări.\n- Importul și exportul tarifelor personalizate.\n\nInterfața modernă și intuitivă permite efectuarea rapidă a calculelor, direct pe șantier sau la birou, reducând timpul necesar estimării materialelor și costurilor.\n\n**Construct Pro – de la măsurători și calcule la devizul final, într-o singură aplicație.**\n\nDezvoltată de ALLEXA.",
+            "release_notes": "",
+            "release_tag": "ro.toolbox.professional-v1",
+            "apk_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.toolbox.professional-v1/application.apk",
+            "icon_url": "https://github.com/allexa25/ALLEXA-Store/releases/download/ro.toolbox.professional-v1/icon.png",
+            "screenshots": [],
+            "published_at": "2026-12-19T11:42:00.806081+00:00"
         }
     ],
     "withdrawn_applications": []
