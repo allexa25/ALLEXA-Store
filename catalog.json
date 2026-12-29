@@ -2,7 +2,7 @@
     "schema_version": 1,
     "store_name": "ALLEXA Store",
     "publisher": "ALLEXA",
-    "updated_at": "2026-12-29T05:36:15.118990+00:00",
+    "updated_at": "2026-12-29T20:16:35.103284+00:00",
     "applications": [
         {
             "name": "Calculator ALLEXA",
@@ -225,7 +225,7 @@
             "size_bytes": 8238443,
             "sha256": "6c4ad06bb5b112a40a110d17fac8fee43dc47d0046a173a9a3a26b71b52856dd",
             "certificate_sha256": "f4b8efdd4f16a1e5427840947eed221ee2bea8f537b4de0b2a19e0ac2c899d44",
-            "category": "Utilitare",
+            "category": "Multimedia",
             "description": "Descriere completă\n\na-radio este o aplicație simplă pentru ascultat posturi de radio online din toată lumea. Alegi țara, atingi postul și asculți.\n\nCe poți face:\n\nrăsfoiești posturile pe țări, cu lista actualizată la pornire\ncauți rapid un post\nadaugi favorite cu o atingere pe stea\nredenumești și reordonezi favoritele\nasculți în fundal, cu ecranul stins\ntrimiți sunetul pe boxe și dispozitive cu Google Cast\n\nÎn mașină, cu Android Auto:\n\nfavoritele la îndemână și căutare de posturi\nschimbare cu butoanele înainte și înapoi\nanunț vocal cu numele postului, dacă telefonul are voce în română\n\nPosturile și siglele provin din catalogul comunitar Radio Browser. Disponibilitatea și calitatea depind de fiecare post. Este necesară o conexiune la internet, iar ascultarea poate consuma date mobile.",
             "release_notes": "",
             "release_tag": "ro.radio.online-v2",
@@ -234,7 +234,8 @@
             "screenshots": [],
             "published_at": "2026-12-29T05:36:14.616178+00:00",
             "first_published_at": "2026-12-28T21:54:29.569502+00:00",
-            "previous_version_code": 1
+            "previous_version_code": 1,
+            "modified_at": "2026-12-29T20:16:35.103225+00:00"
         }
     ],
     "withdrawn_applications": []
